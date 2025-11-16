@@ -1,0 +1,117 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# dotenv environment files
+.env
+.env.development
+.env.production
+.env.test
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.tmp/
+temp/
+tmp/
+*.tmp
+
+# Debugging output
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage directories
+coverage/
+.nyc_output/
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript build files (if used)
+dist/
+out/
+
+# React build outputs
+build/
+dist/
+*.map
+
+# Vite and CRA cache
+.vite/
+.cache/
+*.cache
+
+# Local dev server files
+*.local
+*.env.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+docker-compose.override.yml
+.docker/
+*.tar
+*.img
+
+# Sensitive credentials or configs
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+
+# Testing
+coverage/
+jest-html-reporters-*.html
+test-output/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Miscellaneous
+*.zip
+*.7z
+*.rar
+*.gz
+*.tgz
+*.tar
+*.bak
+*.old
+*.orig
+
+# Ignore logs and error dumps
+*.log
+*.stackdump
+
+# Project specific
+public/uploads/
+uploads/
+storage/
+screenshots/
